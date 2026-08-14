@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Samuel Carvajal — Full-Stack Developer</title>
+<meta name="description" content="Portafolio de Samuel Carvajal Restrepo — desarrollo web con React, TypeScript y Node.js." />
+<style>
+  :root {
+    --bg: #fafafa;
+    --surface: #ffffff;
+    --ink: #17181c;
+    --ink-soft: #52565f;
+    --line: #e4e4e7;
+    --accent: #2952e3;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 72px 24px 96px; }
+  header { margin-bottom: 56px; position: relative; }
+  .lang-switch {
+    position: absolute; top: 0; right: 0;
+    display: flex; gap: 2px; background: var(--surface);
+    border: 1px solid var(--line); border-radius: 999px; padding: 3px;
+  }
+  .lang-switch button {
+    border: none; background: transparent; cursor: pointer;
+    font-size: 12.5px; font-weight: 700; letter-spacing: 0.03em;
+    padding: 5px 12px; border-radius: 999px; color: var(--ink-soft);
+    font-family: inherit;
+  }
+  .lang-switch button[aria-pressed="true"] { background: var(--accent); color: #fff; }
+  .lang-switch button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  h1 { font-size: clamp(28px, 5vw, 38px); margin: 0 0 10px; }
+  .role { color: var(--accent); font-weight: 600; font-size: 16px; margin: 0 0 18px; }
+  .intro { color: var(--ink-soft); font-size: 16px; max-width: 62ch; margin: 0 0 20px; }
+  .stack { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tag {
+    font-size: 12.5px; font-weight: 600; letter-spacing: 0.02em;
+    background: var(--surface); border: 1px solid var(--line);
+    padding: 5px 11px; border-radius: 999px; color: var(--ink-soft);
+  }
+  .contact { margin-top: 24px; display: flex; gap: 16px; flex-wrap: wrap; }
+  .contact a {
+    color: var(--accent); text-decoration: none; font-weight: 600; font-size: 14.5px;
+  }
+  .contact a:hover { text-decoration: underline; }
+
+  h2.section-title {
+    font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em;
+    color: var(--ink-soft); margin: 0 0 20px; border-bottom: 1px solid var(--line);
+    padding-bottom: 12px;
+  }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+  .card {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+    padding: 22px; display: flex; flex-direction: column; gap: 10px;
+  }
+  .card h3 { margin: 0; font-size: 18px; }
+  .card p { margin: 0; color: var(--ink-soft); font-size: 14.5px; }
+  .card .meta { font-size: 12px; color: var(--ink-soft); }
+  .card a.visit {
+    margin-top: auto; align-self: flex-start; font-size: 14px; font-weight: 600;
+    color: var(--accent); text-decoration: none;
+  }
+  .card a.visit:hover { text-decoration: underline; }
+
+  footer {
+    margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--line);
+    font-size: 13px; color: var(--ink-soft);
+  }
+
+  @media (max-width: 480px) {
+    .lang-switch { position: static; margin-bottom: 20px; align-self: flex-start; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="lang-switch" role="group" aria-label="Idioma / Language">
+      <button type="button" data-lang-btn="es" aria-pressed="true">ES</button>
+      <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+    </div>
+
+    <p class="role">Full-Stack Developer</p>
+    <h1>Samuel Carvajal Restrepo</h1>
+    <p class="intro"
+       data-es="Construyo sitios web rápidos y a medida — React, TypeScript, Node.js. Como cofundador de un estudio de desarrollo web, diseñé, construí y desplegué los proyectos de abajo de punta a punta: diseño, desarrollo y despliegue a producción."
+       data-en="I build fast, custom websites — React, TypeScript, Node.js. As co-founder of a web development studio, I designed, built, and deployed the projects below end-to-end: design, development, and production deployment.">
+      Construyo sitios web rápidos y a medida — React, TypeScript, Node.js. Como cofundador de un estudio de desarrollo web, diseñé, construí y desplegué los proyectos de abajo de punta a punta: diseño, desarrollo y despliegue a producción.
+    </p>
+    <div class="stack">
+      <span class="tag">React</span>
+      <span class="tag">TypeScript</span>
+      <span class="tag">Node.js</span>
+      <span class="tag">NestJS</span>
+      <span class="tag">Tailwind CSS</span>
+      <span class="tag">Vite</span>
+      <span class="tag">PostgreSQL</span>
+    </div>
+    <div class="contact">
+      <a href="https://www.linkedin.com/in/samuel-carvajal-restrepo-339530412/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:samuelcarvajalre@gmail.com">samuelcarvajalre@gmail.com</a>
+    </div>
+  </header>
+
+  <section>
+    <h2 class="section-title" data-es="Proyectos" data-en="Projects">Proyectos</h2>
+    <div class="grid">
+
+      <div class="card">
+        <h3>Dentra</h3>
+        <p data-es="Sitio de odontología estética en Medellín — diseño de sonrisa, contenido a medida y sistema de diseño propio del cliente."
+           data-en="Cosmetic dentistry site in Medellín — smile design, custom content, and a design system built for the client.">
+          Sitio de odontología estética en Medellín — diseño de sonrisa, contenido a medida y sistema de diseño propio del cliente.
+        </p>
+        <p class="meta">React · TypeScript · Vite · Tailwind CSS</p>
+        <a class="visit" href="https://dentra-mockup.vercel.app/" target="_blank" rel="noopener" data-es="Ver sitio →" data-en="Visit site →">Ver sitio →</a>
+      </div>
+
+      <div class="card">
+        <h3>Mesa Merlot</h3>
+        <p data-es="Catering exclusivo en Medellín — sitio de presentación con identidad visual propia."
+           data-en="Exclusive catering service in Medellín — presentation site with its own visual identity.">
+          Catering exclusivo en Medellín — sitio de presentación con identidad visual propia.
+        </p>
+        <p class="meta">React · TypeScript · Vite · Tailwind CSS</p>
+        <a class="visit" href="https://mesa-merlot-v2.vercel.app/" target="_blank" rel="noopener" data-es="Ver sitio →" data-en="Visit site →">Ver sitio →</a>
+      </div>
+
+      <div class="card">
+        <h3>Anchor &amp; Co.</h3>
+        <p data-es="Sitio propio del estudio — Anchor CO Sites, sitios web para pequeñas empresas colombianas."
+           data-en="The studio's own site — Anchor CO Sites, websites for small Colombian businesses.">
+          Sitio propio del estudio — Anchor CO Sites, sitios web para pequeñas empresas colombianas.
+        </p>
+        <p class="meta">React · TypeScript · Vite · Tailwind CSS</p>
+        <a class="visit" href="https://www.anchorcosites.site/" target="_blank" rel="noopener" data-es="Ver sitio →" data-en="Visit site →">Ver sitio →</a>
+      </div>
+
+    </div>
+  </section>
+
+  <footer data-es="Portafolio de Samuel Carvajal Restrepo." data-en="Portfolio of Samuel Carvajal Restrepo.">
+    Portafolio de Samuel Carvajal Restrepo.
+  </footer>
+
+</div>
+
+<script>
+  (function () {
+    var STORAGE_KEY = "portfolio-lang";
+    var buttons = document.querySelectorAll("[data-lang-btn]");
+    var nodes = document.querySelectorAll("[data-es][data-en]");
+
+    function applyLang(lang) {
+      nodes.forEach(function (node) {
+        node.textContent = node.getAttribute("data-" + lang);
+      });
+      buttons.forEach(function (btn) {
+        var active = btn.getAttribute("data-lang-btn") === lang;
+        btn.setAttribute("aria-pressed", active ? "true" : "false");
+      });
+      document.documentElement.setAttribute("lang", lang);
+      try { localStorage.setItem(STORAGE_KEY, lang); } catch (e) {}
+    }
+
+    buttons.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        applyLang(btn.getAttribute("data-lang-btn"));
+      });
+    });
+
+    var saved = null;
+    try { saved = localStorage.getItem(STORAGE_KEY); } catch (e) {}
+    if (saved === "en") applyLang("en");
+  })();
+</script>
+</body>
+</html>
